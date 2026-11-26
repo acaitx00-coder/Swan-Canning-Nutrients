@@ -1,0 +1,89 @@
+---
+title: "Where did nutrient targets fall short?"
+subtitle: "Swan–Canning catchments, Western Australia · Historical monitoring review · 2016–2020 KPI years"
+output:
+  html_document:
+    self_contained: true
+    css: report.css
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=FALSE, error=FALSE, fig.width=8.7, dpi=135)
+source("analysis.R",local=TRUE)
+```
+
+## Decision brief
+
+**Nitrogen was the more persistent gap at the stricter target.** Of 74 assessable catchment-years per nutrient, total nitrogen (TN) met its long-term target 26 times and total phosphorus (TP) met its target 60 times. Both passed the short-term target 69 times. Thus the regional short-term score alone hides a substantial difference between the nutrients.
+
+Two catchments warrant different follow-up. **Ellen Brook** failed the first assessment stage for both nutrients in all five KPI years. **Southern River** passed that stage every year but failed the stricter stage for both nutrients every year. The distinction changes what a field team should check.
+
+## Evidence and unit of analysis
+
+We extracted all cells in Tables 3 and 4 of the WA Department of Biodiversity, Conservation and Attractions (DBCA) five-year review. Each row pairs one catchment, one KPI year and one nutrient with two published decisions. The extract covers 15 catchments, five years and two nutrients. South Belmont Main Drain has no decision for either nutrient in 2018. Its two rows remain in the audit and are excluded from pass-rate denominators.
+
+DBCA evaluated concentrations from weeks 22–43 in the preceding three years. For example, the 2020 score used records from 2017–2019. Sample count and assessment history influenced the permitted number of exceedances. The published short-term / long-term targets were **2.0 / 1.0 mg/L for TN** and **0.2 / 0.1 mg/L for TP**. The units apply to the underlying measurements. The collected data here record decisions.
+
+## Where the assessment stopped
+
+The heatmap preserves the first stage that failed. Ochre cells identify a short-term pass followed by a long-term failure. Dark rust marks a failed short-term target, which closes the long-term assessment gate. Grey denotes a missing decision.
+
+```{r heatmap, fig.height=6.3, fig.cap="Figure 1. Each tile represents one reported catchment-year assessment for one nutrient."}
+sites <- rev(sort(unique(x$catchment)))
+years <- sort(unique(x$year))
+cols <- c("#28756B","#E7B664","#923F37","#D7DADB")
+par(mar=c(3,11,.8,.8))
+plot.new()
+plot.window(xlim=c(.4,11.6),ylim=c(.4,length(sites)+1.5))
+for (i in seq_len(nrow(x))) {
+  xx <- match(x$year[i], years) + ifelse(x$nutrient[i]=="TP",6,0)
+  yy <- match(x$catchment[i],sites)
+  rect(xx-.47,yy-.46,xx+.47,yy+.46,col=cols[as.integer(x$stage[i])],border=NA)
+}
+axis(2,seq_along(sites),sites,las=2,tick=FALSE,cex.axis=.83)
+axis(1,c(1:5,7:11),rep(years,2),tick=FALSE,cex.axis=.83)
+text(c(3,9),length(sites)+1,c("Total nitrogen","Total phosphorus"),font=2)
+legend("bottom",inset=c(0,-.14),xpd=NA,horiz=TRUE,bty="n",cex=.77,
+       fill=cols,legend=levels(x$stage))
+```
+
+Bannister Creek, Bayswater Brook, Bennett Brook and Bickley Brook each passed the long-term TP target in all five KPI years while missing the long-term TN target every year. Canning River, Helena River and Susannah Brook passed both long-term targets throughout. These contrasts identify sites for comparison within this reporting framework.
+
+## How much does the denominator matter?
+
+```{r denominators}
+show <- cbind(Nutrient=rownames(by_nutrient),by_nutrient)
+knitr::kable(show,row.names=FALSE,col.names=c("Nutrient","Assessed","Short pass","Long pass",
+  "Long pass / assessed (%)","Long pass / short pass (%)"))
+```
+
+Across all assessed catchment-years, the long-term pass rates differed by **45.9 percentage points** (81.1% versus 35.1%). Restricting the denominator to the 69 assessments per nutrient that cleared the first stage raises both rates. The conclusion about which nutrient more often missed the stricter target holds under both definitions.
+
+```{r yearly,fig.height=3.8,fig.cap="Figure 2. Long-term passes divided by catchments assessed for that nutrient. There were 14 assessable catchments in 2018 and 15 in each other year."}
+par(mar=c(3.7,4.3,.7,.7))
+plot(range(years),c(0,100),type="n",xlab="KPI year",ylab="Long-term pass (%)",xaxt="n",las=1)
+axis(1,years,years)
+abline(h=seq(0,100,25),col="grey90")
+for (nut in c("TN","TP")){
+  d <- annual[annual$nutrient==nut, ]
+  lines(d$year,d$long_pass_all_pct,type="b",lwd=2,pch=if(nut=="TN") 16 else 17,
+        col=if(nut=="TN") "#87521A" else "#216E67")
+}
+legend("bottomleft",c("Total nitrogen","Total phosphorus"),pch=c(16,17),
+       lty=1,col=c("#87521A","#216E67"),bty="n",cex=.85)
+```
+
+TN long-term passes fell from eight catchments in the 2016 assessment to three in 2019 and four in 2020. Consecutive scores share two years of observations. A regression treating the five scores as independent would overstate the information about change. Neither the size of a concentration exceedance nor the mass of nutrients delivered can be inferred from these categories.
+
+## Monitoring implications
+
+Start with Ellen Brook if the brief concerns repeated short-term failures. Retrieve dated TN, TP and flow observations, inspect sampling coverage during high flows and compare concentrations with discharge before investigating sources. For Southern River, examine the distribution of concentrations around the stricter thresholds. At sites with persistent TN-only gaps, include nitrogen fractions in the follow-up brief to help distinguish dissolved and particulate contributions.
+
+For a present-day decision, obtain recent observations and the applicable assessment method. To prioritise nutrient delivery to the estuary, calculate loads from matched flow and concentration data. A catchment with a higher pass rate can still deliver a large load if its discharge is high.
+
+## Verification and source
+
+The 300 extracted status cells include four missing entries. The R pipeline checks the complete catchment × year × nutrient grid and reproduces **224 pass decisions from 296 scored cells**, matching DBCA Table 1. This independent total complements the row-level PDF page references in the data file.
+
+Department of Biodiversity, Conservation and Attractions (2023). *Swan Canning Estuary Indicators and Targets*. Supporting document to the Swan Canning River Protection Strategy Five Year Review – 2022. Tables 1–4 and section 2.1. [Original report](https://library.dbca.wa.gov.au/static/FullTextFiles/208502.pdf).
+

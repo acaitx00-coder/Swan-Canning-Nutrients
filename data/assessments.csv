@@ -1,0 +1,151 @@
+catchment,year,nutrient,short,long,pdf_page
+Avon River,2016,TN,pass,pass,7
+Avon River,2017,TN,pass,pass,7
+Avon River,2018,TN,pass,fail,7
+Avon River,2019,TN,pass,fail,7
+Avon River,2020,TN,pass,fail,7
+Bannister Creek,2016,TN,pass,fail,7
+Bannister Creek,2017,TN,pass,fail,7
+Bannister Creek,2018,TN,pass,fail,7
+Bannister Creek,2019,TN,pass,fail,7
+Bannister Creek,2020,TN,pass,fail,7
+Bayswater Brook,2016,TN,pass,fail,7
+Bayswater Brook,2017,TN,pass,fail,7
+Bayswater Brook,2018,TN,pass,fail,7
+Bayswater Brook,2019,TN,pass,fail,7
+Bayswater Brook,2020,TN,pass,fail,7
+Bennett Brook,2016,TN,pass,fail,7
+Bennett Brook,2017,TN,pass,fail,7
+Bennett Brook,2018,TN,pass,fail,7
+Bennett Brook,2019,TN,pass,fail,7
+Bennett Brook,2020,TN,pass,fail,7
+Bickley Brook,2016,TN,pass,fail,7
+Bickley Brook,2017,TN,pass,fail,7
+Bickley Brook,2018,TN,pass,fail,7
+Bickley Brook,2019,TN,pass,fail,7
+Bickley Brook,2020,TN,pass,fail,7
+Blackadder Creek,2016,TN,pass,pass,7
+Blackadder Creek,2017,TN,pass,fail,7
+Blackadder Creek,2018,TN,pass,fail,7
+Blackadder Creek,2019,TN,pass,fail,7
+Blackadder Creek,2020,TN,pass,fail,7
+Canning River,2016,TN,pass,pass,7
+Canning River,2017,TN,pass,pass,7
+Canning River,2018,TN,pass,pass,7
+Canning River,2019,TN,pass,pass,7
+Canning River,2020,TN,pass,pass,7
+Ellen Brook,2016,TN,fail,fail,7
+Ellen Brook,2017,TN,fail,fail,7
+Ellen Brook,2018,TN,fail,fail,7
+Ellen Brook,2019,TN,fail,fail,7
+Ellen Brook,2020,TN,fail,fail,7
+Helena River,2016,TN,pass,pass,7
+Helena River,2017,TN,pass,pass,7
+Helena River,2018,TN,pass,pass,7
+Helena River,2019,TN,pass,pass,7
+Helena River,2020,TN,pass,pass,7
+Jane Brook,2016,TN,pass,pass,7
+Jane Brook,2017,TN,pass,pass,7
+Jane Brook,2018,TN,pass,pass,7
+Jane Brook,2019,TN,pass,fail,7
+Jane Brook,2020,TN,pass,pass,7
+Mills Street Main Drain,2016,TN,pass,fail,7
+Mills Street Main Drain,2017,TN,pass,fail,7
+Mills Street Main Drain,2018,TN,pass,fail,7
+Mills Street Main Drain,2019,TN,pass,fail,7
+Mills Street Main Drain,2020,TN,pass,fail,7
+South Belmont Main Drain,2016,TN,pass,pass,7
+South Belmont Main Drain,2017,TN,pass,pass,7
+South Belmont Main Drain,2018,TN,nd,nd,7
+South Belmont Main Drain,2019,TN,pass,fail,7
+South Belmont Main Drain,2020,TN,pass,fail,7
+Southern River,2016,TN,pass,fail,7
+Southern River,2017,TN,pass,fail,7
+Southern River,2018,TN,pass,fail,7
+Southern River,2019,TN,pass,fail,7
+Southern River,2020,TN,pass,fail,7
+Susannah Brook,2016,TN,pass,pass,7
+Susannah Brook,2017,TN,pass,pass,7
+Susannah Brook,2018,TN,pass,pass,7
+Susannah Brook,2019,TN,pass,pass,7
+Susannah Brook,2020,TN,pass,pass,7
+Yule Brook,2016,TN,pass,pass,7
+Yule Brook,2017,TN,pass,pass,7
+Yule Brook,2018,TN,pass,fail,7
+Yule Brook,2019,TN,pass,fail,7
+Yule Brook,2020,TN,pass,fail,7
+Avon River,2016,TP,pass,pass,7
+Avon River,2017,TP,pass,pass,7
+Avon River,2018,TP,pass,pass,7
+Avon River,2019,TP,pass,pass,7
+Avon River,2020,TP,pass,pass,7
+Bannister Creek,2016,TP,pass,pass,7
+Bannister Creek,2017,TP,pass,pass,7
+Bannister Creek,2018,TP,pass,pass,7
+Bannister Creek,2019,TP,pass,pass,7
+Bannister Creek,2020,TP,pass,pass,7
+Bayswater Brook,2016,TP,pass,pass,7
+Bayswater Brook,2017,TP,pass,pass,7
+Bayswater Brook,2018,TP,pass,pass,7
+Bayswater Brook,2019,TP,pass,pass,7
+Bayswater Brook,2020,TP,pass,pass,7
+Bennett Brook,2016,TP,pass,pass,7
+Bennett Brook,2017,TP,pass,pass,7
+Bennett Brook,2018,TP,pass,pass,7
+Bennett Brook,2019,TP,pass,pass,7
+Bennett Brook,2020,TP,pass,pass,7
+Bickley Brook,2016,TP,pass,pass,7
+Bickley Brook,2017,TP,pass,pass,7
+Bickley Brook,2018,TP,pass,pass,7
+Bickley Brook,2019,TP,pass,pass,7
+Bickley Brook,2020,TP,pass,pass,7
+Blackadder Creek,2016,TP,pass,pass,7
+Blackadder Creek,2017,TP,pass,pass,7
+Blackadder Creek,2018,TP,pass,pass,7
+Blackadder Creek,2019,TP,pass,pass,7
+Blackadder Creek,2020,TP,pass,pass,7
+Canning River,2016,TP,pass,pass,7
+Canning River,2017,TP,pass,pass,7
+Canning River,2018,TP,pass,pass,7
+Canning River,2019,TP,pass,pass,7
+Canning River,2020,TP,pass,pass,7
+Ellen Brook,2016,TP,fail,fail,7
+Ellen Brook,2017,TP,fail,fail,7
+Ellen Brook,2018,TP,fail,fail,7
+Ellen Brook,2019,TP,fail,fail,7
+Ellen Brook,2020,TP,fail,fail,7
+Helena River,2016,TP,pass,pass,7
+Helena River,2017,TP,pass,pass,7
+Helena River,2018,TP,pass,pass,7
+Helena River,2019,TP,pass,pass,7
+Helena River,2020,TP,pass,pass,7
+Jane Brook,2016,TP,pass,pass,7
+Jane Brook,2017,TP,pass,pass,7
+Jane Brook,2018,TP,pass,pass,7
+Jane Brook,2019,TP,pass,pass,7
+Jane Brook,2020,TP,pass,pass,7
+Mills Street Main Drain,2016,TP,pass,pass,8
+Mills Street Main Drain,2017,TP,pass,pass,8
+Mills Street Main Drain,2018,TP,pass,pass,8
+Mills Street Main Drain,2019,TP,pass,fail,8
+Mills Street Main Drain,2020,TP,pass,fail,8
+South Belmont Main Drain,2016,TP,pass,pass,8
+South Belmont Main Drain,2017,TP,pass,pass,8
+South Belmont Main Drain,2018,TP,nd,nd,8
+South Belmont Main Drain,2019,TP,pass,fail,8
+South Belmont Main Drain,2020,TP,pass,fail,8
+Southern River,2016,TP,pass,fail,8
+Southern River,2017,TP,pass,fail,8
+Southern River,2018,TP,pass,fail,8
+Southern River,2019,TP,pass,fail,8
+Southern River,2020,TP,pass,fail,8
+Susannah Brook,2016,TP,pass,pass,8
+Susannah Brook,2017,TP,pass,pass,8
+Susannah Brook,2018,TP,pass,pass,8
+Susannah Brook,2019,TP,pass,pass,8
+Susannah Brook,2020,TP,pass,pass,8
+Yule Brook,2016,TP,pass,pass,8
+Yule Brook,2017,TP,pass,pass,8
+Yule Brook,2018,TP,pass,pass,8
+Yule Brook,2019,TP,pass,pass,8
+Yule Brook,2020,TP,pass,pass,8

@@ -1,0 +1,121 @@
+"catchment","nutrient","stage","Freq"
+"Avon River","TN","Both passed",2
+"Bannister Creek","TN","Both passed",0
+"Bayswater Brook","TN","Both passed",0
+"Bennett Brook","TN","Both passed",0
+"Bickley Brook","TN","Both passed",0
+"Blackadder Creek","TN","Both passed",1
+"Canning River","TN","Both passed",5
+"Ellen Brook","TN","Both passed",0
+"Helena River","TN","Both passed",5
+"Jane Brook","TN","Both passed",4
+"Mills Street Main Drain","TN","Both passed",0
+"South Belmont Main Drain","TN","Both passed",2
+"Southern River","TN","Both passed",0
+"Susannah Brook","TN","Both passed",5
+"Yule Brook","TN","Both passed",2
+"Avon River","TP","Both passed",5
+"Bannister Creek","TP","Both passed",5
+"Bayswater Brook","TP","Both passed",5
+"Bennett Brook","TP","Both passed",5
+"Bickley Brook","TP","Both passed",5
+"Blackadder Creek","TP","Both passed",5
+"Canning River","TP","Both passed",5
+"Ellen Brook","TP","Both passed",0
+"Helena River","TP","Both passed",5
+"Jane Brook","TP","Both passed",5
+"Mills Street Main Drain","TP","Both passed",3
+"South Belmont Main Drain","TP","Both passed",2
+"Southern River","TP","Both passed",0
+"Susannah Brook","TP","Both passed",5
+"Yule Brook","TP","Both passed",5
+"Avon River","TN","Long only failed",3
+"Bannister Creek","TN","Long only failed",5
+"Bayswater Brook","TN","Long only failed",5
+"Bennett Brook","TN","Long only failed",5
+"Bickley Brook","TN","Long only failed",5
+"Blackadder Creek","TN","Long only failed",4
+"Canning River","TN","Long only failed",0
+"Ellen Brook","TN","Long only failed",0
+"Helena River","TN","Long only failed",0
+"Jane Brook","TN","Long only failed",1
+"Mills Street Main Drain","TN","Long only failed",5
+"South Belmont Main Drain","TN","Long only failed",2
+"Southern River","TN","Long only failed",5
+"Susannah Brook","TN","Long only failed",0
+"Yule Brook","TN","Long only failed",3
+"Avon River","TP","Long only failed",0
+"Bannister Creek","TP","Long only failed",0
+"Bayswater Brook","TP","Long only failed",0
+"Bennett Brook","TP","Long only failed",0
+"Bickley Brook","TP","Long only failed",0
+"Blackadder Creek","TP","Long only failed",0
+"Canning River","TP","Long only failed",0
+"Ellen Brook","TP","Long only failed",0
+"Helena River","TP","Long only failed",0
+"Jane Brook","TP","Long only failed",0
+"Mills Street Main Drain","TP","Long only failed",2
+"South Belmont Main Drain","TP","Long only failed",2
+"Southern River","TP","Long only failed",5
+"Susannah Brook","TP","Long only failed",0
+"Yule Brook","TP","Long only failed",0
+"Avon River","TN","Short failed",0
+"Bannister Creek","TN","Short failed",0
+"Bayswater Brook","TN","Short failed",0
+"Bennett Brook","TN","Short failed",0
+"Bickley Brook","TN","Short failed",0
+"Blackadder Creek","TN","Short failed",0
+"Canning River","TN","Short failed",0
+"Ellen Brook","TN","Short failed",5
+"Helena River","TN","Short failed",0
+"Jane Brook","TN","Short failed",0
+"Mills Street Main Drain","TN","Short failed",0
+"South Belmont Main Drain","TN","Short failed",0
+"Southern River","TN","Short failed",0
+"Susannah Brook","TN","Short failed",0
+"Yule Brook","TN","Short failed",0
+"Avon River","TP","Short failed",0
+"Bannister Creek","TP","Short failed",0
+"Bayswater Brook","TP","Short failed",0
+"Bennett Brook","TP","Short failed",0
+"Bickley Brook","TP","Short failed",0
+"Blackadder Creek","TP","Short failed",0
+"Canning River","TP","Short failed",0
+"Ellen Brook","TP","Short failed",5
+"Helena River","TP","Short failed",0
+"Jane Brook","TP","Short failed",0
+"Mills Street Main Drain","TP","Short failed",0
+"South Belmont Main Drain","TP","Short failed",0
+"Southern River","TP","Short failed",0
+"Susannah Brook","TP","Short failed",0
+"Yule Brook","TP","Short failed",0
+"Avon River","TN","Missing",0
+"Bannister Creek","TN","Missing",0
+"Bayswater Brook","TN","Missing",0
+"Bennett Brook","TN","Missing",0
+"Bickley Brook","TN","Missing",0
+"Blackadder Creek","TN","Missing",0
+"Canning River","TN","Missing",0
+"Ellen Brook","TN","Missing",0
+"Helena River","TN","Missing",0
+"Jane Brook","TN","Missing",0
+"Mills Street Main Drain","TN","Missing",0
+"South Belmont Main Drain","TN","Missing",1
+"Southern River","TN","Missing",0
+"Susannah Brook","TN","Missing",0
+"Yule Brook","TN","Missing",0
+"Avon River","TP","Missing",0
+"Bannister Creek","TP","Missing",0
+"Bayswater Brook","TP","Missing",0
+"Bennett Brook","TP","Missing",0
+"Bickley Brook","TP","Missing",0
+"Blackadder Creek","TP","Missing",0
+"Canning River","TP","Missing",0
+"Ellen Brook","TP","Missing",0
+"Helena River","TP","Missing",0
+"Jane Brook","TP","Missing",0
+"Mills Street Main Drain","TP","Missing",0
+"South Belmont Main Drain","TP","Missing",1
+"Southern River","TP","Missing",0
+"Susannah Brook","TP","Missing",0
+"Yule Brook","TP","Missing",0
