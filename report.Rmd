@@ -1,5 +1,6 @@
 ---
 title: "Where did nutrient targets fall short?"
+author: "Kacey Cheng"
 subtitle: "Swan–Canning catchments, Western Australia · Historical monitoring review · 2016–2020 KPI years"
 output:
   html_document:
@@ -20,7 +21,7 @@ Two catchments warrant different follow-up. **Ellen Brook** failed the first ass
 
 ## Evidence and unit of analysis
 
-We extracted all cells in Tables 3 and 4 of the WA Department of Biodiversity, Conservation and Attractions (DBCA) five-year review. Each row pairs one catchment, one KPI year and one nutrient with two published decisions. The extract covers 15 catchments, five years and two nutrients. South Belmont Main Drain has no decision for either nutrient in 2018. Its two rows remain in the audit and are excluded from pass-rate denominators.
+I extracted all cells in Tables 3 and 4 of the WA Department of Biodiversity, Conservation and Attractions (DBCA) five-year review. Each row pairs one catchment, one KPI year and one nutrient with two published decisions. The extract covers 15 catchments, five years and two nutrients. South Belmont Main Drain has no decision for either nutrient in 2018. Its two rows remain in the audit and are excluded from pass-rate denominators.
 
 DBCA evaluated concentrations from weeks 22–43 in the preceding three years. For example, the 2020 score used records from 2017–2019. Sample count and assessment history influenced the permitted number of exceedances. The published short-term / long-term targets were **2.0 / 1.0 mg/L for TN** and **0.2 / 0.1 mg/L for TP**. The units apply to the underlying measurements. The collected data here record decisions.
 
