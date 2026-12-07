@@ -1,6 +1,6 @@
 # Nutrient targets in the Swan–Canning catchments
 
-I compared total nitrogen and total phosphorus against DBCA’s published targets for the 2016–2020 KPI years. Across 74 assessable catchment-years per nutrient, nitrogen met the long-term target 26 times and phosphorus met it 60 times. Ellen Brook repeatedly missed the first assessment stage. Southern River passed that stage but missed the stricter targets.
+I compared total nitrogen and total phosphorus against DBCA’s published targets for the 2016–2020 KPI year. Across 74 assessable catchment-years per nutrient, nitrogen met the long-term target 26 times and phosphorus met it 60 times. Ellen Brook repeatedly missed the first assessment stage. Southern River passed that stage but missed the stricter targets.
 
 [Read the catchment report](https://acaitx00-coder.github.io/Swan-Canning-Nutrients/) · [Annual results](results/annual.csv)
 
